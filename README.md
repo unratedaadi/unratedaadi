@@ -1,3 +1,4 @@
+<img src="https://komarev.com/ghpvc/?username=unratedaadi&style=for-the-badge&color=0e75b6" alt="Profile Views"/>
 
 <div align="center">
 
@@ -7,7 +8,6 @@
 
 Building intelligent systems through machine learning, computer vision, and scalable engineering.
 
-<img src="https://komarev.com/ghpvc/?username=unratedaadi&style=for-the-badge&color=0e75b6" alt="Profile Views"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=AI%2FML+Engineering;Computer+Vision+%26+Deep+Learning;Industrial+Anomaly+Detection;Research-Oriented+Development;Building+Intelligent+Systems" alt="Typing SVG"/>
 
