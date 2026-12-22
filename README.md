@@ -1,4 +1,4 @@
-# Aaditya Jain
+# Aaditya Nahar Jain
 
 ### Data Science · Machine Learning · AI Engineering
 
