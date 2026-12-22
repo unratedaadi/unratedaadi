@@ -1,35 +1,59 @@
+<div align="center">
+
 # Aaditya Nahar Jain
 
-### Data Science · Machine Learning · AI Engineering
+### Data Scientist · Machine Learning Engineer · AI Engineer
 
-I build reproducible analyses, evaluate machine learning systems, and turn models into usable software. My work spans industrial computer vision, causal modeling, forecasting, geospatial ML, and interactive analytics.
+**Turning data into decisions and machine learning into usable systems.**
 
-[GitHub](https://github.com/unratedaadi) · [Explore all repositories](https://github.com/unratedaadi?tab=repositories)
+[Portfolio](https://aadityanaharjain.online/) · [LinkedIn](https://www.linkedin.com/in/aaditya-nahar-jain-9185b9324/) · [Repositories](https://github.com/unratedaadi?tab=repositories)
+
+</div>
+
+---
+
+## About me
+
+I work across applied data science, computer vision, and AI engineering. My projects cover the full workflow: framing a problem, preparing data, establishing baselines, evaluating results, and building interfaces that make the work usable. I am especially interested in industrial inspection, causal inference, forecasting, and geospatial imagery.
+
+## Technical focus
+
+| Area | Skills demonstrated in my projects |
+| --- | --- |
+| **Data science** | Python, pandas, NumPy, exploratory analysis, cohort retention, customer segmentation, statistical analysis, Plotly, Streamlit |
+| **Machine learning** | scikit-learn, regression, uplift modeling, time series baselines, held-out evaluation, computer vision, anomaly detection |
+| **AI engineering** | FastAPI, React, SQLite, Python packaging, reproducible pipelines, tests, reporting, model-facing interfaces |
+| **Research** | Benchmark design, event-level and geographic splits, pilot experiments, clear reporting of limitations |
 
 ## Featured projects
 
-| Rank | Project | Why it leads |
-| --- | --- | --- |
-| **1** | [DefectVision Research](https://github.com/unratedaadi/DefectVision-Research) | Industrial anomaly detection research with an installable Python package, tests, configurations, and measured pilot benchmarks. Results are explicitly scoped as research pilots. |
-| **2** | [Experimentation & Uplift Modeling](https://github.com/unratedaadi/experimentation-uplift-modeling) | Causal ML on a randomized email experiment, with a treatment effect, confidence interval, held-out uplift evaluation, and reproducible outputs. |
-| **3** | [DefectVision Pro](https://github.com/unratedaadi/defectvision-pro) | Full-stack visual inspection workspace using FastAPI, React, and SQLite for inspection history, analytics, and reports. Model inference requires a trained checkpoint and adapter. |
-| **4** | [Customer Segmentation & Retention Analysis](https://github.com/unratedaadi/customer-segmentation-and-retention-analysis) | Transaction cleaning, RFM segmentation, cohort retention, and a Streamlit dashboard linked to business decisions. |
-| **5** | [Demand Forecasting & Time Series Modeling](https://github.com/unratedaadi/demand-forecasting-time-series-modeling) | Retail forecasting with seasonal-naive and trend baselines, a 12-week holdout, MAE/RMSE/MAPE, and generated reports. |
-| **6** | [FloodScope AI](https://github.com/unratedaadi/FloodScope-AI) | Sentinel-1 flood segmentation research toolkit with event-level evaluation and few-shot adaptation. The repository provides a runnable baseline, not benchmark claims. |
-| **7** | [DroughtScope AI](https://github.com/unratedaadi/DroughtScope-AI) | Multispectral imagery pipeline for vegetation stress, including spectral indices and evaluation. Clearly framed as a research prototype. |
-| **8** | [Competitive Exam Student Analytics](https://github.com/unratedaadi/Competitive-Exam-Student-Analytics-Mental-Health-Diagnostics) | End-to-end analysis of study habits, stress, sleep, and performance with statistical analysis and an interactive dashboard. |
+| Project | What it demonstrates |
+| --- | --- |
+| **[DefectVision Research](https://github.com/unratedaadi/DefectVision-Research)** | Industrial anomaly detection research with an installable Python package, configurations, tests, and measured pilot benchmarks. |
+| **[DefectVision Pro](https://github.com/unratedaadi/defectvision-pro)** | A visual inspection workspace using FastAPI, React, and SQLite for inspection history, analytics, and reports. Inference requires a trained checkpoint and adapter. |
+| **[Experimentation & Uplift Modeling](https://github.com/unratedaadi/experimentation-uplift-modeling)** | A randomized marketing experiment with treatment-effect estimation, confidence intervals, and held-out uplift evaluation. |
+| **[Customer Segmentation & Retention Analysis](https://github.com/unratedaadi/customer-segmentation-and-retention-analysis)** | RFM segmentation, cohort analysis, and a Streamlit dashboard that connects transaction data to marketing decisions. |
+| **[Demand Forecasting & Time Series Modeling](https://github.com/unratedaadi/demand-forecasting-time-series-modeling)** | Retail forecasting with transparent baselines, a 12-week holdout, error metrics, and generated reports. |
+| **[FloodScope AI](https://github.com/unratedaadi/FloodScope-AI)** | Sentinel-1 flood segmentation toolkit with event-level evaluation and few-shot adaptation workflows. |
+| **[DroughtScope AI](https://github.com/unratedaadi/DroughtScope-AI)** | Multispectral vegetation-stress research toolkit with spectral-index calculation and evaluation. |
+| **[Competitive Exam Student Analytics](https://github.com/unratedaadi/Competitive-Exam-Student-Analytics-Mental-Health-Diagnostics)** | Statistical analysis and interactive reporting on study habits, stress, sleep, and performance. |
 
-## More relevant work
+## More work by theme
 
-- [NLP Insights Platform for Amazon Customer Reviews](https://github.com/unratedaadi/nlp-insights-platform-of-amazon-customer-review) — review analytics and NLP.
-- [Solar Power Forecaster](https://github.com/unratedaadi/Solar-Power-Forecaster) and [Solar Plant Performance Analyzer](https://github.com/unratedaadi/Solar-Plant-Performance-Analyzer) — energy forecasting and performance analysis.
-- [E-Commerce Sales Analysis](https://github.com/unratedaadi/E-Commerce-Sales-Analysis) — exploratory sales analysis and visualization.
-- [Computer Vision and Image Processing](https://github.com/unratedaadi/Computer-Vision-and-Image-Processing) — computer vision coursework and experiments.
+- **NLP and analytics:** [Amazon Customer Review Insights](https://github.com/unratedaadi/nlp-insights-platform-of-amazon-customer-review), [E-Commerce Sales Analysis](https://github.com/unratedaadi/E-Commerce-Sales-Analysis)
+- **Energy and forecasting:** [Solar Power Forecaster](https://github.com/unratedaadi/Solar-Power-Forecaster), [Solar Plant Performance Analyzer](https://github.com/unratedaadi/Solar-Plant-Performance-Analyzer)
+- **Computer vision:** [Computer Vision and Image Processing](https://github.com/unratedaadi/Computer-Vision-and-Image-Processing), [Hand Gesture Tic-Tac-Toe](https://github.com/unratedaadi/hand-gesture-tic-tac-toe)
+- **Software engineering:** [Containerized Online Quiz System](https://github.com/unratedaadi/containerized-online-quiz-system)
 
-## Focus areas
+## How I work
 
-**Data science:** exploratory analysis, customer segmentation, cohort analysis, experimentation, forecasting, and dashboards.  
-**Machine learning:** model baselines, held-out evaluation, computer vision, geospatial imagery, and causal uplift.  
-**AI engineering:** Python packages, APIs, full-stack model interfaces, reproducible workflows, and tests.
+I value reproducible code, explicit baselines, honest evaluation, and clear documentation. Research prototypes and pilot results are labeled as such; repository descriptions distinguish implemented features from work that needs model weights, data, or deployment validation.
 
-<sub>Project ordering reflects relevance to data scientist, AI engineer, and ML engineer roles, plus the evidence and reproducibility visible in the public repositories. It is a portfolio order, not a claim about production deployment.</sub>
+---
+
+<div align="center">
+
+**Interested in data science, ML engineering, or AI engineering collaboration?**  
+[Connect on LinkedIn](https://www.linkedin.com/in/aaditya-nahar-jain-9185b9324/) · [Visit my portfolio](https://aadityanaharjain.online/)
+
+</div>
